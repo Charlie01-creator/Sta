@@ -13,17 +13,17 @@ window.SITE = {
   /* Images: set src to a file in assets/img/ (e.g. 'assets/img/exterior.jpg') once the restaurant authorises it. */
   images: {
     hero:  { src: 'assets/img/19.jpg', alt: 'STA Drip Restaurant & Cafe beside the STABEX Fuel Station, Kasana', label: 'exterior, wide landscape for the full-bleed hero' },
-    about: { src: '15.jpg', alt: 'Dining room at STA Drip', label: 'interior, wide shot of the dining room' },
-    about2:{ src: '', alt: 'A served meal at STA Drip', label: 'a plated meal, close up (square)' },
-    exp1:  { src: '', alt: 'Guests at a table at STA Drip', label: 'breakfast at the table (portrait)' },
-    exp2:  { src: '', alt: 'A served meal at STA Drip', label: 'lunch plate (portrait)' },
-    exp3:  { src: '', alt: 'Evening dining at STA Drip', label: 'evening table (portrait)' },
-    g1: { src: '', alt: 'STA Drip exterior', label: 'exterior' },
-    g2: { src: '', alt: 'STA Drip dining room', label: 'interior' },
-    g3: { src: '', alt: 'A main meal at STA Drip', label: 'main meal' },
-    g4: { src: '', alt: 'A drink at STA Drip', label: 'drink' },
-    g5: { src: '', alt: 'Coffee at STA Drip', label: 'coffee' },
-    g6: { src: '', alt: 'Table setting at STA Drip', label: 'table detail' },
-    g7: { src: '', alt: 'Evening atmosphere at STA Drip', label: 'evening atmosphere (wide)' }
+    about: { src: 'assets/img/9.jpg', alt: 'Dining room at STA Drip', label: 'interior, wide shot of the dining room' },
+    about2:{ src: 'assets/img/2.jpg', alt: 'A served meal at STA Drip', label: 'a plated meal, close up (square)' },
+    exp1:  { src: 'assets/img/16.jpg', alt: 'Guests at a table at STA Drip', label: 'breakfast at the table (portrait)' },
+    exp2:  { src: 'assets/img/18.jpg', alt: 'A served meal at STA Drip', label: 'lunch plate (portrait)' },
+    exp3:  { src: 'assets/img/13.jpg', alt: 'Evening dining at STA Drip', label: 'evening table (portrait)' },
+    g1: { src: 'assets/img/3.jpg', alt: 'STA Drip exterior', label: 'exterior' },
+    g2: { src: 'assets/img/5.jpg', alt: 'STA Drip dining room', label: 'interior' },
+    g3: { src: 'assets/img/15.jpg', alt: 'A main meal at STA Drip', label: 'main meal' },
+    g4: { src: 'assets/img/4.jpg', alt: 'A drink at STA Drip', label: 'drink' },
+    g5: { src: 'assets/img/20.jpg', alt: 'Coffee at STA Drip', label: 'coffee' },
+    g6: { src: 'assets/img/8.jpg', alt: 'Table setting at STA Drip', label: 'table detail' },
+    g7: { src: 'assets/img/6.jpg', alt: 'Evening atmosphere at STA Drip', label: 'evening atmosphere (wide)' }
   }
 };
