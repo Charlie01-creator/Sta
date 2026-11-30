@@ -12,7 +12,7 @@ window.SITE = {
   social: { /* instagram:'https://...', facebook:'https://...' (verified links only) */ },
   /* Images: set src to a file in assets/img/ (e.g. 'assets/img/exterior.jpg') once the restaurant authorises it. */
   images: {
-    hero:  { src: '', alt: 'STA Drip Restaurant & Cafe beside the STABEX Fuel Station, Kasana', label: 'exterior, wide landscape for the full-bleed hero' },
+    hero:  { src: '19.jpg', alt: 'STA Drip Restaurant & Cafe beside the STABEX Fuel Station, Kasana', label: 'exterior, wide landscape for the full-bleed hero' },
     about: { src: '', alt: 'Dining room at STA Drip', label: 'interior, wide shot of the dining room' },
     about2:{ src: '', alt: 'A served meal at STA Drip', label: 'a plated meal, close up (square)' },
     exp1:  { src: '', alt: 'Guests at a table at STA Drip', label: 'breakfast at the table (portrait)' },
